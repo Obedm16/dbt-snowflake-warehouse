@@ -1,0 +1,14 @@
+version: "1"
+context:
+  active-host: "ez885.us1.dbt.com"
+  active-project: "70471823516227"
+projects:
+  - project-name: "obed_Analytics"
+    project-id: "70471823516227"
+    account-name: "Elexar Limited"
+    account-id: "70471823501801"
+    account-host: "ez885.us1.dbt.com"
+    token-name: "cloud-cli-5e96"
+    token-value: "dbtu_sVkKV6Y6c-Osr-ViCONpZKMWxeM5SLPxjhBSKy5BGSXN5Khhbk"
+
+

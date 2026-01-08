@@ -1,0 +1,44 @@
+name: 'dbt_project'
+version: '1.0.0'
+
+profile: 'dbt_project'
+
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+models:
+  +transient: false
+  dbt_project:
+    # Project-level config
+    +materialized: view
+    
+    # Specific model configurations
+    profit_us:
+      +schema: TRAINING
+      +materialized: table
+    
+    example:
+      +materialized: view
+    
+    customers_stg:
+      +schema: DBT_SCHEMA
+    
+    orders_stg:
+      +schema: DBT_SCHEMA
+    
+    orderitems_stg:
+      +schema: DBT_SCHEMA
+    
+    customerrevenue:
+      +materialized: table
+    
+    orders_fact:
+      +materialized: table
+      +schema: DBT_SCHEMA
